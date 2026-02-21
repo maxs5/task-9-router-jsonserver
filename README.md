@@ -10,12 +10,3 @@
 - `/task/:id` — страница задачи (полный текст, редактирование, удаление, кнопка "Назад")
 - `/404` — страница ошибки
 
-## Запуск
-```bash
-npm install
-npm run server
-npm start
-```
-
-- JSON Server: `http://localhost:3001/todos`
-- Frontend: `http://localhost:3000`
